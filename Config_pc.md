@@ -16,7 +16,7 @@ Stockage: [WD Black SN770](https://www.digitec.ch/fr/s1/product/wd-black-sn770-2
 
 RAM: [Corsair Vengeance](https://www.digitec.ch/fr/s1/product/corsair-vengeance-2-x-16gb-4800-mhz-ram-ddr5-dimm-memoire-vive-17713383) (DDR5 pas utile et cher mais compatible avec processeur)
 
-carte graphique: https://www.orderflow.ch/fr/products/14455041
+carte graphique: https://www.orderflow.ch/fr/products/14455041 / ou https://www.digitec.ch/fr/s1/product/gigabyte-geforce-rtx-4090-gaming-oc-24g-24-go-carte-graphique-22594251
 
 
 
